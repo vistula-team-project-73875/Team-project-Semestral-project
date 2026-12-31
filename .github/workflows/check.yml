@@ -52,7 +52,7 @@ jobs:
           DATABASE_URL: postgresql://postgres:ci_only@127.0.0.1:5432/finance
   publish:
     needs: [verify, postgres]
-    if: github.repository == 'vistula-team-project-73875/Tean-project-Semestral-project' && github.ref == 'refs/heads/main' && github.event_name == 'push'
+    if: github.repository == 'vistula-team-project-73875/Team-project-Semestral-project' && github.ref == 'refs/heads/main' && github.event_name == 'push'
     runs-on: ubuntu-24.04
     timeout-minutes: 3
     permissions:
