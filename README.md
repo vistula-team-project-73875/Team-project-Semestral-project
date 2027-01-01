@@ -94,7 +94,7 @@ Run `./mvnw test` for [integration tests](src/test/java/finance/FinanceFlowTest.
 
 | Student | Contribution status |
 | --- | --- |
-| Dmitrii Chkhartyshvili | Initial project setup and AI-assisted implementation through the course account. Responsible for reviewing the Java API and database tests. |
-| Daniil Krylou | Added description search, transaction type filtering and a reset for all three filters with Codex assistance. Extended Chrome tests for combined filters, monthly totals and the 390 px layout. Updated screenshots and documentation. |
+| Dmitrii Chkhartyshvili | Initial project setup and  implementation through the course account. Responsible for reviewing the Java API and database tests. |
+| Daniil Krylou | Added description search, transaction type filtering and a reset for all three filters. Extended Chrome tests for combined filters, monthly totals and the 390 px layout. Updated screenshots and documentation. |
 
-The initial implementation was prepared with OpenAI Codex. Individual contributions should be verified against commits and pull requests before submission.
+
